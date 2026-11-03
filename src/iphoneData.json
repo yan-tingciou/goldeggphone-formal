@@ -72,6 +72,24 @@
         "backCover": "背板2500/中框5000"
     },
     {
+        "key": "9",
+        "type": "iPhone 16e 17e",
+        "glass": "",
+        "screen": 4200,
+        "originalScreen": 8000,
+        "certifiedBattery": "",
+        "originalBattery": 3200,
+        "lens": "/2500",
+        "faceID": "",
+        "button": "-",
+        "handset": 1800,
+        "expansion": "",
+        "volumeKey": 1800,
+        "microphone": 2500,
+        "boardTrial": 5000,
+        "backCover": "背板2500/中框3500"
+    },
+    {
         "key": "5",
         "type": "iPhone 16 Pro Max",
         "glass": "",
@@ -142,24 +160,6 @@
         "microphone": 2500,
         "boardTrial": 5000,
         "backCover": "背板2500/中框5000"
-    },
-    {
-        "key": "9",
-        "type": "iPhone 16e",
-        "glass": "",
-        "screen": 4200,
-        "originalScreen": 8000,
-        "certifiedBattery": "",
-        "originalBattery": 3200,
-        "lens": "/2500",
-        "faceID": "",
-        "button": "-",
-        "handset": 1800,
-        "expansion": "",
-        "volumeKey": 1800,
-        "microphone": 2500,
-        "boardTrial": 5000,
-        "backCover": "背板2500/中框3500"
     },
     {
         "key": "10",
