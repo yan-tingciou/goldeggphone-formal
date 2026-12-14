@@ -1,9 +1,45 @@
 [
     {
         "key": "1",
+        "type": "iPhone 18 Pro Max",
+        "glass": "",
+        "screen": "",
+        "originalScreen": "-",
+        "certifiedBattery": "",
+        "originalBattery": "-",
+        "lens": "",
+        "faceID": "-",
+        "button": "-",
+        "handset": "-",
+        "expansion": "",
+        "volumeKey": "-",
+        "microphone": "-",
+        "boardTrial": "-",
+        "backCover": ""
+    },
+    {
+        "key": "2",
+        "type": "iPhone 18 Pro",
+        "glass": "",
+        "screen": "",
+        "originalScreen": "-",
+        "certifiedBattery": "",
+        "originalBattery": "-",
+        "lens": "",
+        "faceID": "-",
+        "button": "-",
+        "handset": "-",
+        "expansion": "",
+        "volumeKey": "-",
+        "microphone": "-",
+        "boardTrial": "-",
+        "backCover": ""
+    },
+    {
+        "key": "3",
         "type": "iPhone 17 Pro Max",
         "glass": "",
-        "screen": "9900/副5600",
+        "screen": "8900/副5000",
         "originalScreen": 12800,
         "certifiedBattery": "",
         "originalBattery": 3800,
@@ -15,13 +51,13 @@
         "volumeKey": 1800,
         "microphone": 3000,
         "boardTrial": 6500,
-        "backCover": "背板2500/中框5500"
+        "backCover": "背板2200/中框5500"
     },
     {
-        "key": "2",
+        "key": "4",
         "type": "iPhone 17 Pro",
         "glass": "",
-        "screen": "9000/副5000",
+        "screen": "8500/副4700",
         "originalScreen": 11300,
         "certifiedBattery": "",
         "originalBattery": 3800,
@@ -33,13 +69,13 @@
         "volumeKey": 1800,
         "microphone": 3000,
         "boardTrial": 6500,
-        "backCover": "背板2500/中框5500"
+        "backCover": "背板2200/中框5500"
     },
     {
-        "key": "3",
+        "key": "5",
         "type": "iPhone 17 Air",
         "glass": "",
-        "screen": "-",
+        "screen": "/副4700",
         "originalScreen": 11300,
         "certifiedBattery": "",
         "originalBattery": 3800,
@@ -54,10 +90,10 @@
         "backCover": "電洽"
     },
     {
-        "key": "4",
+        "key": "6",
         "type": "iPhone 17",
         "glass": "",
-        "screen": "8500/副4500",
+        "screen": "6800/副4500",
         "originalScreen": 11000,
         "certifiedBattery": "",
         "originalBattery": 3200,
@@ -69,10 +105,10 @@
         "volumeKey": 1800,
         "microphone": 2800,
         "boardTrial": 6000,
-        "backCover": "背板2500/中框5000"
+        "backCover": "背板2200/中框5000"
     },
     {
-        "key": "9",
+        "key": "7",
         "type": "iPhone 16e 17e",
         "glass": "",
         "screen": 4200,
@@ -87,13 +123,13 @@
         "volumeKey": 1800,
         "microphone": 2500,
         "boardTrial": 5000,
-        "backCover": "背板2500/中框3500"
+        "backCover": "背板2200/中框3500"
     },
     {
-        "key": "5",
+        "key": "8",
         "type": "iPhone 16 Pro Max",
         "glass": "",
-        "screen": "9000/副5000",
+        "screen": "8000/副4700",
         "originalScreen": 12800,
         "certifiedBattery": "",
         "originalBattery": 3800,
@@ -105,13 +141,13 @@
         "volumeKey": 1800,
         "microphone": 2500,
         "boardTrial": 5500,
-        "backCover": "背板2500/中框5000"
+        "backCover": "背板2200/中框5000"
     },
     {
-        "key": "6",
+        "key": "9",
         "type": "iPhone 16 Pro",
         "glass": "",
-        "screen": "7000/副4500",
+        "screen": "/副4200",
         "originalScreen": 11300,
         "certifiedBattery": "",
         "originalBattery": 3800,
@@ -123,13 +159,13 @@
         "volumeKey": 1800,
         "microphone": 2500,
         "boardTrial": 5500,
-        "backCover": "背板2500/中框5000"
+        "backCover": "背板2200/中框5000"
     },
     {
-        "key": "7",
+        "key": "10",
         "type": "iPhone 16 Plus",
         "glass": "",
-        "screen": "5000/4500",
+        "screen": "4800/3800",
         "originalScreen": 11300,
         "certifiedBattery": "",
         "originalBattery": 3200,
@@ -141,10 +177,10 @@
         "volumeKey": 1800,
         "microphone": 2500,
         "boardTrial": 5000,
-        "backCover": "背板2500/中框5000"
+        "backCover": "背板2200/中框5000"
     },
     {
-        "key": "8",
+        "key": "11",
         "type": "iPhone 16",
         "glass": "",
         "screen": "6000/副4000",
@@ -159,10 +195,10 @@
         "volumeKey": 1800,
         "microphone": 2500,
         "boardTrial": 5000,
-        "backCover": "背板2500/中框5000"
+        "backCover": "背板2200/中框5000"
     },
     {
-        "key": "10",
+        "key": "12",
         "type": "iPhone 15 Pro Max",
         "glass": 8000,
         "screen": "7500/副4500",
@@ -177,10 +213,10 @@
         "volumeKey": 1500,
         "microphone": 2500,
         "boardTrial": 5000,
-        "backCover": "背板2500/中框5000"
+        "backCover": "背板2200/中框5000"
     },
     {
-        "key": "11",
+        "key": "13",
         "type": "iPhone 15 Pro",
         "glass": 7000,
         "screen": "7200/副4500",
@@ -195,13 +231,13 @@
         "volumeKey": 1500,
         "microphone": 2500,
         "boardTrial": 5000,
-        "backCover": "背板2500/中框5000"
+        "backCover": "背板2200/中框5000"
     },
     {
-        "key": "12",
+        "key": "14",
         "type": "iPhone 15 Plus",
         "glass": 4500,
-        "screen": "5200/4000",
+        "screen": "4600/副3600",
         "originalScreen": 11000,
         "certifiedBattery": "1500/1600",
         "originalBattery": 3000,
@@ -213,13 +249,13 @@
         "volumeKey": 1500,
         "microphone": 2500,
         "boardTrial": 4500,
-        "backCover": "背板2500/中框4500"
+        "backCover": "背板2200/中框4500"
     },
     {
-        "key": "13",
+        "key": "15",
         "type": "iPhone 15",
         "glass": 4000,
-        "screen": "5200/副4000",
+        "screen": "4500/副3600",
         "originalScreen": 9000,
         "certifiedBattery": "1500/1600",
         "originalBattery": 3000,
@@ -231,13 +267,13 @@
         "volumeKey": 1500,
         "microphone": 2000,
         "boardTrial": 4500,
-        "backCover": "背板2500/中框4500"
+        "backCover": "背板2200/中框4500"
     },
     {
-        "key": "14",
+        "key": "16",
         "type": "iPhone 14 Pro Max",
         "glass": 8500,
-        "screen": "6800/副4200",
+        "screen": "/副4000",
         "originalScreen": 12500,
         "certifiedBattery": "1500/1600",
         "originalBattery": 3000,
@@ -252,10 +288,10 @@
         "backCover": "背板3000/後殼4000"
     },
     {
-        "key": "15",
+        "key": "17",
         "type": "iPhone 14 Pro",
         "glass": 6500,
-        "screen": "6000/副4200",
+        "screen": "5500/副4000",
         "originalScreen": 11000,
         "certifiedBattery": "1400/1500",
         "originalBattery": 3000,
@@ -270,10 +306,10 @@
         "backCover": "背板3000/後殼4000"
     },
     {
-        "key": "16",
+        "key": "18",
         "type": "iPhone 14 Plus",
         "glass": 4000,
-        "screen": "5200/副3500",
+        "screen": "4500/副3500",
         "originalScreen": 11000,
         "certifiedBattery": "1400/1500",
         "originalBattery": 3000,
@@ -285,13 +321,13 @@
         "volumeKey": 1500,
         "microphone": 1500,
         "boardTrial": 4000,
-        "backCover": "背板2500/中框4000"
+        "backCover": "背板2000/中框4000"
     },
     {
-        "key": "17",
+        "key": "19",
         "type": "iPhone 14",
         "glass": 4000,
-        "screen": "4000/副3000",
+        "screen": "3900/副3000",
         "originalScreen": 9000,
         "certifiedBattery": "1400/1500",
         "originalBattery": 3000,
@@ -303,13 +339,13 @@
         "volumeKey": 1500,
         "microphone": 1500,
         "boardTrial": 4000,
-        "backCover": "背板2500/中框4000"
+        "backCover": "背板2000/中框4000"
     },
     {
-        "key": "18",
+        "key": "20",
         "type": "iPhone 13 Pro Max",
         "glass": 6500,
-        "screen": "5200/副3400",
+        "screen": "5000",
         "originalScreen": 10800,
         "certifiedBattery": "1400/1500",
         "originalBattery": 2600,
@@ -324,7 +360,7 @@
         "backCover": "後殼3500"
     },
     {
-        "key": "19",
+        "key": "21",
         "type": "iPhone 13 Pro",
         "glass": 5000,
         "screen": "4800/副3200",
@@ -342,10 +378,10 @@
         "backCover": "後殼3500"
     },
     {
-        "key": "20",
+        "key": "22",
         "type": "iPhone 13",
         "glass": 3500,
-        "screen": "4000/副3000",
+        "screen": "3600/副2800",
         "originalScreen": 9000,
         "certifiedBattery": "1300/1400",
         "originalBattery": 2600,
@@ -360,7 +396,7 @@
         "backCover": "後殼3500"
     },
     {
-        "key": "21",
+        "key": "23",
         "type": "iPhone 13 Mini",
         "glass": 3000,
         "screen": "4500/副2600",
@@ -378,10 +414,10 @@
         "backCover": "後殼3500"
     },
     {
-        "key": "22",
+        "key": "24",
         "type": "iPhone 12 Pro Max",
         "glass": 3500,
-        "screen": "5000/副3400",
+        "screen": "4500",
         "originalScreen": "電洽",
         "certifiedBattery": "1300/1400",
         "originalBattery": 2500,
@@ -396,10 +432,10 @@
         "backCover": "後殼3500"
     },
     {
-        "key": "23",
+        "key": "25",
         "type": "iPhone 12 Pro",
         "glass": 3000,
-        "screen": "3500/副2800",
+        "screen": "3400/副2600",
         "originalScreen": "電洽",
         "certifiedBattery": "1200/1300",
         "originalBattery": 2500,
@@ -414,10 +450,10 @@
         "backCover": "後殼3500"
     },
     {
-        "key": "24",
+        "key": "26",
         "type": "iPhone 12",
         "glass": 3000,
-        "screen": "3500/副2800",
+        "screen": "3400/副2600",
         "originalScreen": "電洽",
         "certifiedBattery": "1200/1300",
         "originalBattery": 2500,
@@ -432,7 +468,7 @@
         "backCover": "後殼3500"
     },
     {
-        "key": "25",
+        "key": "27",
         "type": "iPhone 12 Mini",
         "glass": 3000,
         "screen": "3500/副3000",
@@ -450,7 +486,7 @@
         "backCover": "後殼3000"
     },
     {
-        "key": "26",
+        "key": "28",
         "type": "iPhone 11 Pro Max",
         "glass": 2500,
         "screen": "3500/副2500",
@@ -468,7 +504,7 @@
         "backCover": "後殼3000"
     },
     {
-        "key": "27",
+        "key": "29",
         "type": "iPhone 11 Pro",
         "glass": 2000,
         "screen": "3000/副2400",
@@ -486,7 +522,7 @@
         "backCover": "後殼3000"
     },
     {
-        "key": "28",
+        "key": "30",
         "type": "iPhone 11",
         "glass": 2500,
         "screen": "2600/副2200",
@@ -504,7 +540,7 @@
         "backCover": "後殼3000"
     },
     {
-        "key": "29",
+        "key": "31",
         "type": "iPhone XS Max",
         "glass": 2300,
         "screen": "3000/副2500",
@@ -522,7 +558,7 @@
         "backCover": "後殼2500"
     },
     {
-        "key": "30",
+        "key": "32",
         "type": "iPhone XS",
         "glass": 2200,
         "screen": "2500/副2000",
@@ -540,7 +576,7 @@
         "backCover": "後殼2500"
     },
     {
-        "key": "31",
+        "key": "33",
         "type": "iPhone XR",
         "glass": 2000,
         "screen": "2300/副1800",
@@ -558,7 +594,7 @@
         "backCover": "後殼2500"
     },
     {
-        "key": "32",
+        "key": "34",
         "type": "iPhone X",
         "glass": 2000,
         "screen": "2500/副2000",
@@ -576,7 +612,7 @@
         "backCover": "後殼2500"
     },
     {
-        "key": "33",
+        "key": "35",
         "type": "iPhone SE3 SE2",
         "glass": "-",
         "screen": "1800",
@@ -594,7 +630,7 @@
         "backCover": "後殼2500"
     },
     {
-        "key": "34",
+        "key": "36",
         "type": "iPhone 8 Plus",
         "glass": "-",
         "screen": "1800",
@@ -612,7 +648,7 @@
         "backCover": "後殼2500"
     },
     {
-        "key": "35",
+        "key": "37",
         "type": "iPhone 8",
         "glass": "-",
         "screen": "1800",
@@ -630,7 +666,7 @@
         "backCover": "後殼2500"
     },
     {
-        "key": "36",
+        "key": "38",
         "type": "iPhone 7 Plus",
         "glass": "-",
         "screen": "1800",
@@ -648,7 +684,7 @@
         "backCover": "後殼2500"
     },
     {
-        "key": "37",
+        "key": "39",
         "type": "iPhone 7",
         "glass": "-",
         "screen": "1800",
