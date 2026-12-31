@@ -13,6 +13,7 @@ import '@fortawesome/fontawesome-free/css/all.css';
 import { Layout, ConfigProvider, FloatButton, Carousel } from "antd";
 import { MenuOutlined } from '@ant-design/icons';
 const { Header, Content, Footer } = Layout;
+const workbenchPhoto = "https://github.com/yan-tingciou/goldeggphone-formal/blob/main/src/images/bg-2.jpg?raw=true";
 
 
 const Root = () => {
@@ -126,12 +127,7 @@ const Root = () => {
           // <News />
           :
           (<Content>
-            <div
-              style={{
-                minHeight: 578,
-                background: '#fff',
-              }}
-            >
+            <div style={{ background: '#fff' }}>
               <h1 className="seo-h1">
                 金機誕手機維修-Apple 獨立維修中心
               </h1>
@@ -139,8 +135,9 @@ const Root = () => {
                 <div>
                   <img src="https://github.com/yan-tingciou/goldeggphone-formal/blob/main/src/images/bg-1.jpg?raw=true" className="bgStyle" ></img>
                 </div>
-                <div>
-                  <img src="https://github.com/yan-tingciou/goldeggphone-formal/blob/main/src/images/bg-2.jpg?raw=true" className="bgStyle" ></img>
+                <div className="workbench-slide">
+                  <img src={workbenchPhoto} className="workbench-backdrop" alt="" />
+                  <img src={workbenchPhoto} className="bgStyle" alt="金機誕手機維修工作台與顯微鏡" />
                 </div>
               </Carousel>
             </div>
